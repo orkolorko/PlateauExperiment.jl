@@ -16,7 +16,7 @@ RigorousInvariantMeasures = "6103b61f-200f-420b-b397-2cbeef157920"
 TaylorModels = "314ce334-5f6e-57ae-acf6-00b6e903104a"
 
 [compat]
-BallArithmetic = "0.3"
+BallArithmetic = "0.3, 0.4"
 DataFrames = "1.7.0"
 FFTW = "1.8.0"
 IntervalArithmetic = "1"
